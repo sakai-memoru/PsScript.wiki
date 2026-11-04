@@ -45,3 +45,13 @@ PWD                            G:\workspace\26\PsScript
 
 
 ```
+
+## PROFILE
+
+```cmd
+PS G:\workspace\26\PsScript> $PROFILE
+C:\Users\sakai\OneDrive\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1
+
+PS G:\workspace\26\PsScript> split-path $PROFILE -Parent
+C:\Users\sakai\OneDrive\Documents\WindowsPowerShell
+```
