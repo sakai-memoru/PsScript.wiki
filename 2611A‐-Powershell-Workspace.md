@@ -76,7 +76,7 @@ WT_PROFILE_ID                  {61c54bbd-c2c6-5271-96e7-009a87ff44bf}
 WT_SESSION                     48b
 ```
 
-## Path
+## $Env:Path
 
 ```cmd
 PS C:\Users\sakai> $Env:Path -split ';' | out-string -Stream | select-string power
