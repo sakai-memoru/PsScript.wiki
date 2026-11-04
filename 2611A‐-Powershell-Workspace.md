@@ -75,3 +75,15 @@ WSLENV                         WT_SESSION:WT_PROFILE_ID:
 WT_PROFILE_ID                  {61c54bbd-c2c6-5271-96e7-009a87ff44bf}
 WT_SESSION                     48b
 ```
+
+## Path
+
+```cmd
+PS C:\Users\sakai> $Env:Path -split ';' | out-string -Stream | select-string power
+
+C:\WINDOWS\System32\WindowsPowerShell\v1.0\
+C:\Users\sakai\Documents\WindowsPowerShell
+C:\Users\sakai\AppData\Local\PowerToys\DSCModules\
+C:\Users\sakai\AppData\Local\PowerToys\bin\
+C:\Users\sakai\OneDrive\Documents\WindowsPowerShell
+```
