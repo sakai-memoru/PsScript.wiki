@@ -48,7 +48,7 @@ PWD                            G:\workspace\26\PsScript
 
 > [!NOTE]
 > `$Variable:PSScriptRoot` は、実行時設定される変数値のよう。
->
+> より、`PSScriptRoot`は、`$PROFILE`の Parent Directoryとして取得すると良い。
 
 ## PROFILE
 
