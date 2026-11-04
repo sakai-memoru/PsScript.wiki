@@ -1,4 +1,4 @@
-```
+```powershell
 #process {
 
 $bootDtm = Get-ComputerInfo -Property OSLastBootUpTime
